@@ -13,8 +13,8 @@ This is part of the training for Tiny Tapeout, I used a design from TT wich is a
 
 ## How to test
 
-This is part of the training for Tiny Tapeout, I used a design from TT wich is a 8-bit Adder. The "Ripple Carry Adder 8 bit" project adds two 8-bit numbers together using a ripple carry adder (RCA) architecture. This is implemented using a series of full adders, each of which adds two bits along with a carry-in from the previous less significant bit. The result is an 8-bit sum and a carry-out bit for the most significant bit.
+This is part of the training for Tiny Tapeout, you can use an FPGA to test it.
 
 ## External hardware
 
-This is part of the training for Tiny Tapeout, I used a design from TT wich is a 8-bit Adder. The "Ripple Carry Adder 8 bit" project adds two 8-bit numbers together using a ripple carry adder (RCA) architecture. This is implemented using a series of full adders, each of which adds two bits along with a carry-in from the previous less significant bit. The result is an 8-bit sum and a carry-out bit for the most significant bit.
+No external hardware needed
